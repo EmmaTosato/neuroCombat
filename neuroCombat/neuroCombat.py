@@ -99,7 +99,7 @@ def neuroCombat(dat,
             covars[:,batch_col] = np.unique(covars[:,batch_col],return_inverse=True)[-1]
         else:
             covars[:,batch_col] = np.unique(covars[:,batch_col],return_inverse=True)[-1]
-            ref_level = covars[np.int(ref_indices[0]),batch_col]
+            ref_level = covars[int(ref_indices[0]),batch_col]
     # create dictionary that stores batch info
     (batch_levels, sample_per_batch) = np.unique(covars[:,batch_col],return_counts=True)
     
